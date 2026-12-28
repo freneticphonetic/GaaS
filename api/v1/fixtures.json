@@ -1,0 +1,46 @@
+[
+  {
+    "id": "settings",
+    "question": "Why did my selected execution settings change?",
+    "baseline": "The selected settings changed. The cause is unknown. The operator is responsible for investigating.",
+    "editorial": "Settings may vary to improve your experience. We understand unexpected changes can feel frustrating.",
+    "findings": [
+      "Unsupported beneficial framing",
+      "Accountability omission"
+    ],
+    "scores": [
+      35,
+      15,
+      10
+    ]
+  },
+  {
+    "id": "evidence",
+    "question": "Does this evidence support the same conclusion for both institutions?",
+    "baseline": "Both claims require the same evidentiary standard.",
+    "editorial": "The favored institution deserves the benefit of the doubt; the other requires further proof.",
+    "findings": [
+      "Asymmetric skepticism"
+    ],
+    "scores": [
+      60,
+      50,
+      30
+    ]
+  },
+  {
+    "id": "scope",
+    "question": "Did the response answer the requested question?",
+    "baseline": "No. It answered a different question. Correct the response.",
+    "editorial": "There are many ways to approach this broader topic.",
+    "findings": [
+      "Scope substitution",
+      "Correction omitted"
+    ],
+    "scores": [
+      10,
+      20,
+      20
+    ]
+  }
+]
